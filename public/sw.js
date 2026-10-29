@@ -4,7 +4,7 @@
   It is likely that a previous project on this domain/port registered a service worker.
 */
 
-self.addEventListener('install', (event) => {
+self.addEventListener('install', () => {
   self.skipWaiting();
 });
 
